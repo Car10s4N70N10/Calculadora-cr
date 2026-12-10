@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Título -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Calculadora"
+        android:textColor="#FF6B00"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <!-- Visor -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/visor_fundo"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/txtExpressao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:minHeight="28dp"
+            android:textColor="#757575"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/txtVisor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:text="0"
+            android:textColor="#212121"
+            android:textSize="52sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtErro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:textColor="#D32F2F"
+            android:textSize="18sp"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <!-- Teclado -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        android:layout_weight="1"
+        android:columnCount="4"
+        android:rowCount="5">
+
+        <Button
+            android:id="@+id/btnLimpar"
+            style="@style/BotaoCalcFuncao"
+            android:text="C" />
+        <Button
+            android:id="@+id/btnApagar"
+            style="@style/BotaoCalcFuncao"
+            android:text="⌫" />
+        <Button
+            android:id="@+id/btnPorcentagem"
+            style="@style/BotaoCalcFuncao"
+            android:text="%" />
+        <Button
+            android:id="@+id/btnDivide"
+            style="@style/BotaoCalcOp"
+            android:text="÷" />
+
+        <Button
+            android:id="@+id/btn7"
+            style="@style/BotaoCalcNum"
+            android:text="7" />
+        <Button
+            android:id="@+id/btn8"
+            style="@style/BotaoCalcNum"
+            android:text="8" />
+        <Button
+            android:id="@+id/btn9"
+            style="@style/BotaoCalcNum"
+            android:text="9" />
+        <Button
+            android:id="@+id/btnMultiplica"
+            style="@style/BotaoCalcOp"
+            android:text="×" />
+
+        <Button
+            android:id="@+id/btn4"
+            style="@style/BotaoCalcNum"
+            android:text="4" />
+        <Button
+            android:id="@+id/btn5"
+            style="@style/BotaoCalcNum"
+            android:text="5" />
+        <Button
+            android:id="@+id/btn6"
+            style="@style/BotaoCalcNum"
+            android:text="6" />
+        <Button
+            android:id="@+id/btnSubtrai"
+            style="@style/BotaoCalcOp"
+            android:text="−" />
+
+        <Button
+            android:id="@+id/btn1"
+            style="@style/BotaoCalcNum"
+            android:text="1" />
+        <Button
+            android:id="@+id/btn2"
+            style="@style/BotaoCalcNum"
+            android:text="2" />
+        <Button
+            android:id="@+id/btn3"
+            style="@style/BotaoCalcNum"
+            android:text="3" />
+        <Button
+            android:id="@+id/btnSoma"
+            style="@style/BotaoCalcOp"
+            android:text="+" />
+
+        <Button
+            android:id="@+id/btnTrocaSinal"
+            style="@style/BotaoCalcFuncao"
+            android:text="+/-" />
+        <Button
+            android:id="@+id/btn0"
+            style="@style/BotaoCalcNum"
+            android:text="0" />
+        <Button
+            android:id="@+id/btnPonto"
+            style="@style/BotaoCalcNum"
+            android:text="." />
+        <Button
+            android:id="@+id/btnIgual"
+            style="@style/BotaoCalcIgual"
+            android:text="=" />
+    </GridLayout>
+
+    <!-- Rodapé Sobre -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:autoLink="email|web"
+        android:gravity="center"
+        android:linksClickable="true"
+        android:text="C.R Software • unbrellagames@gmail.com • https://crsoftwarenews.pages.dev"
+        android:textColor="#757575"
+        android:textSize="14sp" />
+</LinearLayout>

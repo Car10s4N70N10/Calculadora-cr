@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="BotaoCalcBase" parent="android:Widget.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_rowWeight">1</item>
+        <item name="android:layout_gravity">fill</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="BotaoCalcNum" parent="BotaoCalcBase">
+        <item name="android:background">@drawable/btn_num</item>
+        <item name="android:textColor">#212121</item>
+    </style>
+
+    <style name="BotaoCalcOp" parent="BotaoCalcBase">
+        <item name="android:background">@drawable/btn_op</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+    <style name="BotaoCalcFuncao" parent="BotaoCalcBase">
+        <item name="android:background">@drawable/btn_funcao</item>
+        <item name="android:textColor">#FF6B00</item>
+        <item name="android:textSize">26sp</item>
+    </style>
+
+    <style name="BotaoCalcIgual" parent="BotaoCalcBase">
+        <item name="android:background">@drawable/btn_igual</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+</resources>
