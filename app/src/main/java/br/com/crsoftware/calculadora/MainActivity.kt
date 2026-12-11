@@ -47,6 +47,12 @@ class MainActivity : Activity() {
         ligar(R.id.btnIgual) { calc.igual() }
 
         atualizar()
+
+        // CR Ads oficial: banner de publicidade da C.R Software embaixo
+        // do teclado, em faixa própria. Busca os anúncios ativos do
+        // painel do site (sincronizacao.json); sem internet ou sem
+        // anúncio, o banner some e a calculadora funciona normal.
+        CrAds.iniciar(this)
     }
 
     private fun ligar(id: Int, acao: () -> Unit) {

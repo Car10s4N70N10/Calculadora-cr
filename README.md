@@ -19,6 +19,14 @@ Comanda Prazo.
 - Rodapé com a marca C.R Software, e-mail clicável
   (unbrellagames@gmail.com) e link do site
   (https://crsoftwarenews.pages.dev).
+- v1.1: banner CR Ads oficial embaixo do teclado, em faixa própria
+  (sem cobrir botões nem visor), com selo "PUBLICIDADE · CR ADS" e
+  rotação a cada ~6 segundos. Busca os anúncios ativos em
+  https://crsoftwarenews.pages.dev/sincronizacao.json (chave do
+  parceiro `calculadora-cr`); tocar abre o link do anúncio. Sem
+  internet ou sem anúncio, o banner some sem deixar buraco e a
+  calculadora funciona normal. Trocar a propaganda é no painel do
+  site, sem atualizar o app.
 
 ## Como abrir
 
@@ -36,6 +44,8 @@ compileSdk 34, minSdk 26, JDK 17.
 - `MainActivity.kt` : tela, botões e visor (só liga os botões).
 - `Calculator.kt`   : toda a lógica das contas (sem nada de Android,
   dá para testar no computador).
+- `CrAds.kt`        : banner CR Ads oficial (não redesenhar a lógica;
+  só package e `CHAVE_PARCEIRO` mudam por aplicativo).
 
 ## Compilação sem Gradle
 

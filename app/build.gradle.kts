@@ -11,16 +11,16 @@ android {
         applicationId = "br.com.crsoftware.calculadora"
         minSdk = 26
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
     }
 
     signingConfigs {
         create("padrao") {
             storeFile = rootProject.file("keystore/calculadora-cr.keystore")
-            storePassword = "calculadoracr"
+            storePassword = System.getenv("KEYSTORE_PASSWORD") ?: ""
             keyAlias = "calculadora"
-            keyPassword = "calculadoracr"
+            keyPassword = System.getenv("KEYSTORE_PASSWORD") ?: ""
         }
     }
 
